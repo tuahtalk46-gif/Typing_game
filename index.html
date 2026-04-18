@@ -13,14 +13,17 @@
     <div class="app-container">
         <header>
             <h1 class="glitch" data-text="TYPE RACER">TYPE RACER</h1>
-            <p class="subtitle">Beat the AI. Type to start.</p>
+            <p class="subtitle">Type to start.</p>
         </header>
 
         <main>
             <section class="stats-board">
                 <div class="stat-card wpm-card">
                     <span class="stat-label">WPM</span>
-                    <span class="stat-value" id="wpm">0</span>
+                    <div class="wpm-display">
+                        <span class="stat-value" id="wpm">0</span>
+                        <span class="smiley" id="wpm-smiley">😐</span>
+                    </div>
                 </div>
                 <div class="stat-card accuracy-card">
                     <span class="stat-label">ACCURACY</span>
@@ -41,14 +44,6 @@
                     </div>
                     <div class="finish-line"></div>
                 </div>
-                <div class="lane ai-lane">
-                    <div class="lane-label ai-label">AI</div>
-                    <div class="car ai-car" id="ai-car">
-                        <div class="car-body"></div>
-                        <div class="car-wheels"></div>
-                    </div>
-                    <div class="finish-line"></div>
-                </div>
             </section>
 
             <section class="typing-container">
@@ -63,7 +58,7 @@
         <!-- Modals -->
         <div class="modal-overlay hidden" id="game-over-modal">
             <div class="modal-content">
-                <h2 id="result-title">YOU WON!</h2>
+                <h2 id="result-title">FINISHED!</h2>
                 <div class="final-stats">
                     <div class="final-stat">
                         <span class="label">Final WPM</span>
@@ -82,3 +77,4 @@
     <script src="app.js"></script>
 </body>
 </html>
+
